@@ -1,0 +1,7 @@
+
+body {
+  background-color: #e6f7ff; /* halka sky blue */
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 20px;
+}
